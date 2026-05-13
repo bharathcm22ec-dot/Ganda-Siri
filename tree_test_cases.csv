@@ -1,0 +1,7 @@
+Target Health,Tree Code,Sector,Planted Year,Girth (cm),Soil pH,Latitude,Longitude,Notes
+Excellent (90%),GS-TEST-01,North Block,2022,15.5,6.8,12.9716,77.5946,"Optimal pH (6.8), No penalties."
+Good (75%),GS-TEST-02,East Ridge,2021,22.0,5.0,12.9720,77.5950,"pH 5.0 penalty (-15). Total 75%."
+Fair (60%),GS-TEST-03,South Valley,2020,35.0,4.0,12.9730,77.5960,"pH 4.0 penalty (-30). Total 60%."
+Weak (45%),GS-TEST-04,West Plain,2019,42.5,3.0,12.9740,77.5970,"pH 3.0 penalty (-45). Total 45%."
+Critical (30%),GS-TEST-05,Main Gate,2018,50.0,2.0,12.9750,77.5980,"pH 2.0 penalty (-60). Total 30%."
+Critical (0%),GS-TEST-06,Deep Forest,2015,75.0,12.0,12.9760,77.5990,"pH 12.0 penalty (-67.5). Extremely alkaline."

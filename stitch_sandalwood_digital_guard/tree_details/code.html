@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#1e1b1a",
+                    "primary": "#442a22",
+                    "on-primary-fixed": "#2c160e",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#4c4542",
+                    "outline-variant": "#d4c3be",
+                    "surface-bright": "#fff8f6",
+                    "on-tertiary-fixed": "#201a18",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#5d4037",
+                    "tertiary": "#352f2c",
+                    "error": "#ba1a1a",
+                    "surface-variant": "#e9e1df",
+                    "surface-tint": "#77574d",
+                    "on-background": "#1e1b1a",
+                    "surface-container-high": "#efe6e4",
+                    "on-primary-container": "#d4ada1",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#002204",
+                    "on-primary-fixed-variant": "#5d4037",
+                    "primary-fixed": "#ffdbd0",
+                    "surface-container": "#f4ecea",
+                    "inverse-primary": "#e7bdb1",
+                    "surface-container-highest": "#e9e1df",
+                    "tertiary-fixed": "#ece0dc",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "outline": "#827470",
+                    "inverse-surface": "#33302e",
+                    "tertiary-fixed-dim": "#cfc4c0",
+                    "background": "#fff8f6",
+                    "surface": "#fff8f6",
+                    "secondary-container": "#91f78e",
+                    "secondary": "#006e1c",
+                    "on-secondary-fixed-variant": "#005313",
+                    "on-surface-variant": "#504441",
+                    "inverse-on-surface": "#f7efed",
+                    "surface-dim": "#e0d8d6",
+                    "on-tertiary-container": "#bdb3af",
+                    "surface-container-low": "#faf2f0",
+                    "on-secondary-container": "#00731e",
+                    "secondary-fixed-dim": "#78dc77",
+                    "on-error-container": "#93000a",
+                    "primary-fixed-dim": "#e7bdb1",
+                    "on-tertiary-fixed-variant": "#4c4542",
+                    "secondary-fixed": "#94f990"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "xl": "64px",
+                    "lg": "40px",
+                    "xs": "4px",
+                    "sm": "12px",
+                    "gutter": "16px",
+                    "md": "24px",
+                    "margin": "20px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "label-lg": ["Manrope"],
+                    "headline-lg": ["Manrope"],
+                    "label-sm": ["Manrope"],
+                    "headline-xl": ["Manrope"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 8px 32px 0 rgba(93, 64, 55, 0.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-image: radial-gradient(circle at top right, #f4ecea 0%, #fff8f6 100%);
+        }
+        .bento-gradient-1 {
+            background: linear-gradient(135deg, rgba(255, 219, 208, 0.4) 0%, rgba(255, 255, 255, 0.7) 100%);
+        }
+        .bento-gradient-2 {
+            background: linear-gradient(135deg, rgba(148, 249, 144, 0.15) 0%, rgba(255, 255, 255, 0.7) 100%);
+        }
+        .bento-gradient-3 {
+            background: linear-gradient(135deg, rgba(93, 64, 55, 0.1) 0%, rgba(255, 255, 255, 0.7) 100%);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface bg-surface min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-white/70 dark:bg-stone-900/70 backdrop-blur-xl shadow-sm border-b border-stone-200/50 dark:border-stone-800/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="arrow_back">arrow_back</span>
+<span class="text-xl font-extrabold text-stone-900 dark:text-stone-50 font-headline-md">Sandalwood #82</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-container">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ugrUU_15PY1Ft-8Vqat_kxhnE8vExJiE3DSiz5NyRUOCgnbrJ2IjVyHw7rGTGm_U60r98qsGGqpMkItLv3yJulGE4aVBeoKuckfpaiE8GSqfutjMydpmKGsMoyiP8i0JV5aT87naWqkH-J1SpwwWjEgWmXspJJUKaNBRdDb8KHyA4Cf3fX0zzL_KEjxGzWLQl8QVWbcrUWoHCIY0au1ZicIQCVa4FeTDdM3TSYYo38ErxVK_OopZJV1nlbhCyHCIfZ5JWmh6kY1QQ"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-gutter space-y-md max-w-5xl mx-auto">
+<!-- Hero Section: Tree Identity -->
+<section class="relative h-64 rounded-[32px] overflow-hidden shadow-xl ring-1 ring-white/20">
+<img class="w-full h-full object-cover" data-alt="A close-up high-resolution photograph of a mature sandalwood tree trunk showing detailed bark texture and healthy leaf growth" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD49VKgK9DqmmjHcB7QFwcwTf9Y4hTuSaIOHTVYBE7zhPWrsKhkQE02fzDuL2pNOvUhvN2Rw-GaUz5_4slc6QICGYnvt44iCY4PvjvCvmodhLNdwbxeCQ2wVZj5HCD8UA4Yl-mByCUTjj9ll91ByiX43CjFv5P9xEZ3qA2yfGKY7pT8NAFazkcUno6_BtAc-GpzP0uprGKIseNGNPQUexIXhfwyUwaRcFZIPFA0a5S_M0i16nt-SzUld8f_tPydjQwoGQXWWBSgIlc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-md text-white">
+<div class="flex items-center gap-2 mb-xs">
+<span class="px-3 py-1 glass-panel border-none bg-white/20 backdrop-blur-md rounded-full text-label-sm uppercase tracking-widest text-white">Planted 2018</span>
+<span class="px-3 py-1 bg-secondary text-on-secondary rounded-full text-label-sm uppercase tracking-widest">Active Growth</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl">Sandalwood #82</h1>
+<p class="font-body-md opacity-90 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+                    Sector 4, West Ridge Estate
+                </p>
+</div>
+</section>
+<!-- Bento Grid Stats -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Health Score Card - Full Width on Mobile, 2 cols on tablet -->
+<div class="glass-panel bento-gradient-2 p-md rounded-[32px] col-span-2 flex flex-col justify-between min-h-[160px]">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase mb-1">Health Score</h3>
+<p class="font-headline-lg text-headline-lg text-secondary">92%</p>
+</div>
+<div class="w-12 h-12 bg-secondary-container/50 rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+</div>
+<div class="mt-4">
+<div class="w-full bg-white/50 rounded-full h-3 mb-2 overflow-hidden border border-white/20">
+<div class="bg-secondary h-full rounded-full" style="width: 92%"></div>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant line-clamp-1">Optimal soil &amp; moisture detected.</p>
+</div>
+</div>
+<!-- Harvest Window Card -->
+<div class="glass-panel bento-gradient-1 p-md rounded-[32px] col-span-2 flex flex-col justify-between min-h-[160px]">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase mb-1">Harvest</h3>
+<p class="font-headline-lg text-headline-lg text-primary">7 Years</p>
+</div>
+<div class="w-12 h-12 bg-primary-container/30 rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">hourglass_top</span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+<div class="w-2 h-2 rounded-full bg-primary/20"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">65% Heartwood</span>
+</div>
+</div>
+<!-- Security Card -->
+<div class="glass-panel bento-gradient-3 p-md rounded-[32px] col-span-2 md:col-span-1 flex flex-col justify-between min-h-[160px]">
+<div class="flex justify-between items-start">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase">Security</h3>
+<div class="w-10 h-10 bg-white/50 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+</div>
+<div>
+<p class="font-headline-md text-headline-md mb-2">Secure</p>
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 bg-white/40 rounded-lg text-[10px] uppercase font-bold flex items-center gap-1">
+<span class="w-1 h-1 rounded-full bg-secondary"></span> Fence
+                        </span>
+<span class="px-2 py-0.5 bg-white/40 rounded-lg text-[10px] uppercase font-bold flex items-center gap-1">
+<span class="w-1 h-1 rounded-full bg-secondary"></span> CCTV
+                        </span>
+</div>
+</div>
+</div>
+<!-- Current Girth Card -->
+<div class="glass-panel bento-gradient-1 p-md rounded-[32px] col-span-2 md:col-span-1 flex flex-col justify-between min-h-[160px]">
+<div class="flex justify-between items-start">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase">Girth</h3>
+<div class="w-10 h-10 bg-white/50 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">straighten</span>
+</div>
+</div>
+<div>
+<p class="font-headline-md text-headline-md">42 cm</p>
+<p class="text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span> +8cm (YOY)
+                    </p>
+</div>
+</div>
+</div>
+<!-- Growth Visualization Section -->
+<section class="glass-panel p-md rounded-[32px]">
+<div class="flex justify-between items-center mb-md">
+<div>
+<h2 class="font-headline-md text-headline-md">Growth History</h2>
+<p class="text-label-sm text-on-surface-variant">Annual circumference measurements (cm)</p>
+</div>
+<button class="bg-white/50 text-on-surface px-4 py-2 rounded-xl font-label-lg flex items-center gap-2 border border-white/40 transition-all active:scale-95">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+                    Last 5 Years
+                </button>
+</div>
+<div class="h-48 flex items-end justify-between gap-3 px-2 pt-8 border-b border-outline-variant/30 relative">
+<div class="absolute inset-0 flex flex-col justify-between py-6 pointer-events-none opacity-20">
+<div class="border-t border-on-surface-variant w-full"></div>
+<div class="border-t border-on-surface-variant w-full"></div>
+<div class="border-t border-on-surface-variant w-full"></div>
+</div>
+<div class="relative group flex-1 flex flex-col items-center max-w-[60px]">
+<div class="w-full bg-primary/10 rounded-t-xl group-hover:bg-primary/20 transition-all duration-300" style="height: 30%"></div>
+<span class="mt-2 font-label-sm text-on-surface-variant">2019</span>
+</div>
+<div class="relative group flex-1 flex flex-col items-center max-w-[60px]">
+<div class="w-full bg-primary/20 rounded-t-xl group-hover:bg-primary/30 transition-all duration-300" style="height: 45%"></div>
+<span class="mt-2 font-label-sm text-on-surface-variant">2020</span>
+</div>
+<div class="relative group flex-1 flex flex-col items-center max-w-[60px]">
+<div class="w-full bg-primary/40 rounded-t-xl group-hover:bg-primary/50 transition-all duration-300" style="height: 60%"></div>
+<span class="mt-2 font-label-sm text-on-surface-variant">2021</span>
+</div>
+<div class="relative group flex-1 flex flex-col items-center max-w-[60px]">
+<div class="w-full bg-primary/60 rounded-t-xl group-hover:bg-primary/70 transition-all duration-300" style="height: 80%"></div>
+<span class="mt-2 font-label-sm text-on-surface-variant">2022</span>
+</div>
+<div class="relative group flex-1 flex flex-col items-center max-w-[60px]">
+<div class="w-full bg-primary rounded-t-xl group-hover:bg-primary/90 transition-all duration-300" style="height: 100%"></div>
+<span class="mt-2 font-label-sm text-on-surface-variant">2023</span>
+</div>
+</div>
+</section>
+<!-- Technical Specs & Location Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="glass-panel bento-gradient-3 p-md rounded-[32px] flex gap-4 ring-1 ring-white/50">
+<div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0 shadow-inner border border-white/40">
+<img class="w-full h-full object-cover" data-alt="Macro photo of loamy soil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa8-hBbZ28mk6xMZdXByaMWK6EcU3c1StvBPgdmcUko64U6HUHt-8My5pBmDV_YEeTwlqZ2LpTjUMYgzKcqqg39_SRPo7cWt6PslkwCMclCosGapypbmBFx-hfDzesB6t2z8UEt58oEYMCAIoPg6h0NrbcIU10JdkcqsD9zaOJc491xLaXrL_apVSQBJDuXsqfXjFMBt3kiXEuyQzrqLQwo03wkJKNKyInyHT2HSHpTjJwwmJCiNMcUenAt2KIM3bW8856MJiGN6o"/>
+</div>
+<div class="flex flex-col justify-center">
+<h4 class="font-label-lg text-label-lg text-on-surface-variant uppercase mb-1">Soil Profile</h4>
+<p class="font-headline-md text-on-surface text-lg">Loamy Sand (pH 6.8)</p>
+<p class="text-label-sm text-on-surface-variant">High Nitrogen, Med Phosphorus</p>
+</div>
+</div>
+<div class="glass-panel bento-gradient-1 p-md rounded-[32px] flex gap-4 ring-1 ring-white/50">
+<div class="w-20 h-20 rounded-2xl overflow-hidden shrink-0 shadow-inner border border-white/40">
+<img class="w-full h-full object-cover" data-alt="Geospatial map visualization" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCryvJMukJmio2HBySvsP8Ly51P0wR1olWYFIGYKybTXKFw6EKksri3d4dr0LSQsRR5_6sBfouSOh3qMf02cpKSuLfPe_3fxmRtFNXdOabkrqpwT31x7z8wUI6iaxaD5jtM7y7khhq2ew3xzt8D77SveotpC8-E-VneT7t9GWUeop5ooSdHq8xA2SlfaImDhKNZD0RlguNohVLSPyMaHxUKwXxz11OdlYzjtNzzZ1fJl9B2k6yw__0B7L9qICk_jJY3HZKJqKNCg4"/>
+</div>
+<div class="flex flex-col justify-center">
+<h4 class="font-label-lg text-label-lg text-on-surface-variant uppercase mb-1">Geospatial</h4>
+<p class="font-headline-md text-on-surface text-lg">12.97° N, 77.59° E</p>
+<p class="text-label-sm text-on-surface-variant">Altitude: 920m ASL</p>
+</div>
+</div>
+</div>
+<!-- Action Bar -->
+<div class="flex gap-4">
+<button class="flex-1 bg-primary text-white py-4 rounded-2xl font-label-lg flex items-center justify-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">edit_document</span>
+                Update Health Log
+            </button>
+<button class="bg-white/50 text-on-surface p-4 rounded-2xl active:scale-95 transition-transform border border-white/60 shadow-sm">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-white/80 dark:bg-stone-900/80 backdrop-blur-3xl shadow-[0_-10px_40px_rgba(93,64,55,0.08)] rounded-t-[40px] border-t border-white/40">
+<a class="flex flex-col items-center justify-center text-stone-400 px-5 py-2 transition-transform duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="grid_view">grid_view</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest">Dash</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary text-white rounded-2xl px-6 py-2.5 shadow-lg shadow-primary/30 transition-transform duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="forest" style="font-variation-settings: 'FILL' 1;">forest</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest">Trees</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 px-5 py-2 transition-transform duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="gavel">gavel</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest">Sec</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-400 px-5 py-2 transition-transform duration-200 active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="monitoring">monitoring</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest">Stats</span>
+</a>
+</nav>
+</body></html>
